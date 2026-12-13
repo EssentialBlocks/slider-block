@@ -2,7 +2,7 @@
 Contributors: wpdevteam, re_enter_rupok, Asif2BD, rahat89, RahatSheikhLeon
 Tags: gutenberg, block, blocks, editor, progress, progress bar, skill bar, responsive progress bar, animated skillbar, animated progress bar, skill-bars, percentage bar, chart bar, graph bar, gutenberg blocks
 Requires at least: 6.0
-Tested up to: 7.0.4
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.5.1
 License: GPLv3 or later
