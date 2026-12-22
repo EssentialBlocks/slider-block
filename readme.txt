@@ -99,7 +99,7 @@ Yes, it will work with any standard WordPress theme.
 
 == Changelog ==
 
-= 1.5.2 - 17/12/2026 =
+= 1.5.2 - 22/12/2026 =
 * Improved: Compatibility with WordPress 7.2
 * Few minor bug fixes & improvements
 
