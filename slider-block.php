@@ -2,10 +2,11 @@
 
 /**
  * Plugin Name:     Image Slider Block
+ * Plugin URI:      https://essential-blocks.com/
  * Description:     Display Multiple Images In Beautiful Slider & Reduce Page Scroll
  * Version:         1.5.3
  * Author:          WPDeveloper
- * Author URI:           https://wpdeveloper.net
+ * Author URI:           https://wpdeveloper.com/
  * License:         GPL-3.0-or-later
  * License URI:     https://www.gnu.org/licenses/gpl-3.0.html
  * Text Domain:     slider-block
